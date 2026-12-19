@@ -1,0 +1,205 @@
+{
+  "longitude": -119.8457871,
+  "input_id": "59fd4812-860f-4b5d-a6ff-8f8dd8e820fe",
+  "link": "https://www.google.com/maps/place/All+Valley+Roofing+Inc./data=!4m7!3m6!1s0x8094662f0964454d:0x44d2636302956ad5!8m2!3d36.7933011!4d-119.8457871!16s%2Fg%2F1tf163dl!19sChIJTUVkCS9mlIAR1WqVAmNj0kQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "4959135416584596181",
+  "title": "All Valley Roofing Inc.",
+  "categories": [
+    "Roofing contractor"
+  ],
+  "category": "Roofing contractor",
+  "address": "3075 W Ashlan Ave, Fresno, CA 93722",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 347-8232",
+  "plus_code": "Q5V3+8M Fresno, California",
+  "review_count": 12,
+  "review_rating": 3.7,
+  "reviews_per_rating": {
+    "1": 3,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 6
+  },
+  "latitude": 36.7933011,
+  "longtitude": -119.8457871,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ct4TR7gjEIufheO3XLyLtQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=256.15915&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x8094662f0964454d:0x44d2636302956ad5",
+  "street_view_url": "",
+  "place_id": "ChIJTUVkCS9mlIAR1WqVAmNj0kQ",
+  "images": [],
+  "reservations": null,
+  "order_online": [
+    {
+      "link": "https://www.allvalleyroofing.com/contact-us/",
+      "source": "allvalleyroofing.com"
+    }
+  ],
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "114740562173252965593",
+    "name": "All Valley Roofing Inc. (Owner)",
+    "link": "https://www.google.com/maps/contrib/114740562173252965593"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "3075 W Ashlan Ave",
+    "city": "Fresno",
+    "postal_code": "93722",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Always Lit",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIrQLC1SqkwfSoK-eIZ0Lk7Yonzwp9RMmXOzDeueeD5IER7TA=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "This company was contracted thru American Home Shield to repair a roof leak. They tore the roof down, made a complete mess in my pool, left\n25-30 large nails on the ground, which I cleaned up as I have a 6 year old son, and damaged my gutters accessing the roof. I had to clean up the majority of the mess they left, after the job was done. Once I inspected the completed work the tiles on the 2 roof lines were not aligned correctly, there were exposed nails thru the fascia, and several broken tiles, as well as several tiles not locked together correctly. Now 2 months later I’m still waiting for the job to be completed correctly. This has been the worse experience with home repairs since we have owned the home. Update: the repairs still have not been completed as the business owner stated he needs to wait until he has the money to purchase the needed materials. What happened to the $3500 he was paid to do the job?? This is completely unacceptable!",
+      "Images": null,
+      "When": "Edited 8 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aak9XTXdOSEZxYXpkQlZYQm1VRkZUY2prNFRYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/102189006841910638356/reviews?hl=en-US",
+      "posted_at_unix_micros": 1774302261196357,
+      "updated_at_unix_micros": 1775529182540379,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "This company was contracted thru American Home Shield to repair a roof leak. They tore the roof down, made a complete mess in my pool, left\n25-30 large nails on the ground, which I cleaned up as I have a 6 year old son, and damaged my gutters accessing the roof. I had to clean up the majority of the mess they left, after the job was done. Once I inspected the completed work the tiles on the 2 roof lines were not aligned correctly, there were exposed nails thru the fascia, and several broken tiles, as well as several tiles not locked together correctly. Now 2 months later I’m still waiting for the job to be completed correctly. This has been the worse experience with home repairs since we have owned the home. Update: the repairs still have not been completed as the business owner stated he needs to wait until he has the money to purchase the needed materials. What happened to the $3500 he was paid to do the job?? This is completely unacceptable!",
+      "text_translated": "",
+      "published_at": "2026-03-23T21:44:21.196357Z"
+    },
+    {
+      "Name": "Hilarion De Dios",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXPbjraOcf_SNTsBHSNsmymcUzbSnqjeFYFyyksRjuizwr31TqESQ=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "This company was recommended by AHS to fix my roof leak. They inspected my roof from across the street, without even going up to inspect the roof closeup, and gave AHS an estimate of the cost which was denied because it was 600$ àbove AHS' allotted cost for roof leaks. I had to pay this extra cost of 600$ out of pocket. In short, they tried to fix it but failed since the leak became worse. The next roofer did a good job and fixed the leak, but found that all valley just splattered white roof leak sealant and did not even replace any roof tiles. Hope you don't have this same experience.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SalRHbHVVeTE1TlVOMGNFZG1iM1YyY21GUGFYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/105865929634548648629/reviews?hl=en-US",
+      "posted_at_unix_micros": 1756233397954316,
+      "updated_at_unix_micros": 1756233397954316,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "This company was recommended by AHS to fix my roof leak. They inspected my roof from across the street, without even going up to inspect the roof closeup, and gave AHS an estimate of the cost which was denied because it was 600$ àbove AHS' allotted cost for roof leaks. I had to pay this extra cost of 600$ out of pocket. In short, they tried to fix it but failed since the leak became worse. The next roofer did a good job and fixed the leak, but found that all valley just splattered white roof leak sealant and did not even replace any roof tiles. Hope you don't have this same experience.",
+      "text_translated": "",
+      "published_at": "2025-08-26T18:36:37.954316Z"
+    },
+    {
+      "Name": "Tasha B C",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLpVaaPwKeYT-D_ulDXkw2KSWBds62vAaGXNpRNaFjVn7r3lA=s120-c-rp-mo-br100",
+      "Rating": 4,
+      "Description": "James Jeff responded promptly to my roof repair inquiry.  His team arrived the following morning to assess the situation.  We scheduled to move forward with the necessary repairs the following day.  The crew was on time, efficient and completed the work in one day.",
+      "Images": null,
+      "When": "10 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURBbHJ6bDZBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/110412606892111849843/reviews?hl=en-US",
+      "posted_at_unix_micros": 1479872432996000,
+      "updated_at_unix_micros": 1479872432996000,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "James Jeff responded promptly to my roof repair inquiry.  His team arrived the following morning to assess the situation.  We scheduled to move forward with the necessary repairs the following day.  The crew was on time, efficient and completed the work in one day.",
+      "text_translated": "",
+      "published_at": "2016-11-23T03:40:32.996Z"
+    },
+    {
+      "Name": "Ismael Ramirez",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW5G96VzJIMj86feeM5dhtEkhjHq4iDgygyNFPJ9ID4we4AZVoi=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "I called them to see if i can get someone to go to my house and get an estimate on water damage and from the beginning he was RUDE!!! Hung up on me half way through what i was explaining what was up with my roof!!!!! Crappy customer service!!!!",
+      "Images": null,
+      "When": "10 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBcS1HUmZnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/111926673303315823849/reviews?hl=en-US",
+      "posted_at_unix_micros": 1460391149956000,
+      "updated_at_unix_micros": 1460391163698000,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I called them to see if i can get someone to go to my house and get an estimate on water damage and from the beginning he was RUDE!!! Hung up on me half way through what i was explaining what was up with my roof!!!!! Crappy customer service!!!!",
+      "text_translated": "",
+      "published_at": "2016-04-11T16:12:29.956Z"
+    },
+    {
+      "Name": "Jackie Aleman",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIQ2YaEmUJx9Z6b4Gblt7aVaoBOJS8DyBQovMUCJnXAjwbWdA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Very professional and friendly, great work, have recommended friends and family to All Valley. They are the best!!!!!!!!",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR6aktPZE1REAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/115070280789729125147/reviews?hl=en-US",
+      "posted_at_unix_micros": 1717825934768318,
+      "updated_at_unix_micros": 1717825934768318,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Very professional and friendly, great work, have recommended friends and family to All Valley. They are the best!!!!!!!!",
+      "text_translated": "",
+      "published_at": "2024-06-08T05:52:14.768318Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
